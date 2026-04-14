@@ -1,0 +1,7 @@
+let x be 10
+let y be 20
+if y is greater than 10 then
+    say "Inside If"
+    let z be x + y * 10
+    repeat 3 times
+        say z

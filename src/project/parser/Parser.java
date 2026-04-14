@@ -1,11 +1,7 @@
 package project.parser;
 
-import project.interpreter.Environment;
-import project.interpreter.Instruction;
-import project.interpreter.AssignInstruction;
-import project.interpreter.PrintInstruction;
-import project.interpreter.IfInstruction;
-import project.interpreter.RepeatInstruction;
+import project.interpreter.*;
+import project.instruction.*;
 import project.tokenizer.Token;
 import project.tokenizer.TokenType;
 
